@@ -11,7 +11,7 @@
   "variable": [
     {
       "key": "baseUrl",
-      "value": "http://localhost:1218",
+      "value": "https://localhost:1218",
       "type": "string"
     },
     {
